@@ -1,0 +1,6 @@
+product_schema = {
+    'name': {'type': 'string', 'minlength': 3, 'maxlength': 200},
+    'price': {'type': 'decimal', 'min': 0, 'max': 100000},
+    'category': {'type': 'string', 'allowed': ['processor', 'gpu', 'ram']},
+    'ean': {'type': 'string', 'regex': r'^\d{13}$'}
+}
